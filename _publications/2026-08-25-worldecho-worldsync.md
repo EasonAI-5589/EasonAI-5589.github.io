@@ -1,7 +1,7 @@
 ---
 title: "Do Robotic World Models Really Follow Actions? Diagnosing and Aligning Action-Conditioned Generation for Policy Learning"
 collection: publications
-category: preprints
+category: conferences
 selected_order: 1
 project_id: worldecho-worldsync
 project_name: WorldEcho / WorldSync
@@ -11,8 +11,9 @@ image_height: 1673
 permalink: /publication/2026-worldecho-worldsync/
 authors: "Sixiang Chen, Jiaming Liu, Jixian Wu, Yichen Guo, Tinghao Wang, Siyuan Qian, Hao Chen, Jiajun Cao, Jian Tang, Shanghang Zhang"
 date: 2026-08-25
-venue: "arXiv"
-status: "preprint"
+year: 2027
+venue: "ICLR"
+status: "accepted"
 arxiv_id: "2608.24885"
 doi: "10.48550/arXiv.2608.24885"
 paperurl: "https://arxiv.org/abs/2608.24885"

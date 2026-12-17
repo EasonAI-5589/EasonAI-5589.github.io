@@ -1,2 +1,4 @@
 {%- assign rv = include.paper.review -%}
-<span class="review-status" title="{{ include.ui.review_note | escape }}">{{ rv.venue | escape }} · {{ include.ui.under_review }} · {{ include.ui.review_scores }} {{ rv.scores | escape }}{% if rv.rank %} · <strong class="review-rank">{{ include.ui.review_top }} {{ rv.rank | escape }}</strong>{% endif %}</span>
+{%- assign rv_state = include.ui.under_review -%}
+{%- if include.paper.status == 'accepted' -%}{%- assign rv_state = include.ui.accepted -%}{%- endif -%}
+<span class="review-status" title="{{ include.ui.review_note | escape }}">{{ rv.venue | escape }} · {{ rv_state }} · {{ include.ui.review_scores }} {{ rv.scores | escape }}{% if rv.rank %} · <strong class="review-rank">{{ include.ui.review_top }} {{ rv.rank | escape }}</strong>{% endif %}</span>

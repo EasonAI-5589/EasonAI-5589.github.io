@@ -1,6 +1,9 @@
 # News text supports inline Markdown links.
 # Newest first. Use only the date precision confirmed for each announcement.
 # Use one emoji per category in both languages: 🔬 lab / research appointment; 🎉 paper acceptance; 🎓 education; 💼 industry appointment.
+- date: "2026-12"
+  en: "🎉 Two papers (WorldEcho / WorldSync and ReMAP) accepted to ICLR 2027! Grateful to all collaborators!"
+  zh: "🎉 两篇论文（WorldEcho / WorldSync 与 ReMAP）被 ICLR 2027 录用！感谢所有合作者！"
 - date: "2026-09"
   en: "🎉 ProbTraj accepted as a poster at the NeurIPS 2026 Workshop on Foundation Models for Temporal Systems! Congratulations to the ProbTraj team!"
   zh: "🎉 ProbTraj 被 NeurIPS 2026 Workshop on Foundation Models for Temporal Systems 以 Poster 形式录用！祝贺 ProbTraj 团队！"

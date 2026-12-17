@@ -126,8 +126,8 @@ class BilingualRoutes(unittest.TestCase):
 
     def test_work_panels_keep_selected_and_ongoing_entries_separate(self):
         expected = {
-            'selected': ['paper-worldecho-worldsync', 'paper-starpro', 'paper-mico',
-                         'paper-remap', 'paper-regimevggt', 'paper-safedojo'],
+            'selected': ['paper-worldecho-worldsync', 'paper-remap', 'paper-starpro',
+                         'paper-mico', 'paper-regimevggt', 'paper-safedojo'],
             'ongoing': ['inferencenet'],
         }
         for route in ['/', '/zh/', '/projects/', '/zh/projects/']:
@@ -262,5 +262,54 @@ class BilingualRoutes(unittest.TestCase):
                     self.assertEqual(header[:8], b'\x89PNG\r\n\x1a\n')
                     self.assertEqual(struct.unpack('>II', header[16:24]),
                                      (int(img['width']), int(img['height'])))
+
+    def test_iclr_2027_acceptance_statuses_and_news(self):
+        for route in ['/', '/zh/']:
+            with self.subTest(route=route):
+                text = ' '.join(''.join(self.page(route).text).split())
+                for token in ['2026.12', 'WorldEcho / WorldSync', 'ReMAP', 'ICLR 2027']:
+                    self.assertIn(token, text)
+
+        for route in ['/', '/zh/', '/publications/', '/zh/publications/']:
+            is_zh = route.startswith('/zh/')
+            accepted_label = '已录用' if is_zh else 'Accepted'
+            under_review_label = '审稿中' if is_zh else 'Under review'
+            preprint_label = '预印本' if is_zh else 'Preprint'
+            with self.subTest(route=route):
+                details = self.page(route).paper_details
+
+                ws_text = ' '.join(''.join(details['paper-worldecho-worldsync']['text']).split())
+                for token in ['ICLR 2027', '4/4/3', '1%', accepted_label]:
+                    self.assertIn(token, ws_text)
+                self.assertNotIn(under_review_label, ws_text)
+
+                remap_text = ' '.join(''.join(details['paper-remap']['text']).split())
+                for token in ['ICLR 2027', accepted_label]:
+                    self.assertIn(token, remap_text)
+                for forbidden in ['ICLR 2026', '3/3/3', under_review_label]:
+                    self.assertNotIn(forbidden, remap_text)
+
+                mico_text = ' '.join(''.join(details['paper-mico']['text']).split())
+                self.assertIn(preprint_label, mico_text)
+                for forbidden in ['ICLR 2027', '3/3/2', under_review_label]:
+                    self.assertNotIn(forbidden, mico_text)
+
+        for route, accepted_label, under_review_label, preprint_label in [
+            ('/projects/remap/', 'Accepted', 'Under review', 'Preprint'),
+            ('/zh/projects/remap/', '已录用', '审稿中', '预印本'),
+            ('/projects/mico/', 'Accepted', 'Under review', 'Preprint'),
+            ('/zh/projects/mico/', '已录用', '审稿中', '预印本'),
+        ]:
+            with self.subTest(route=route):
+                text = ' '.join(''.join(self.page(route).text).split())
+                if route.endswith('/remap/'):
+                    self.assertIn('ICLR 2027', text)
+                    self.assertIn(accepted_label, text)
+                    for forbidden in ['ICLR 2026', '3/3/3', under_review_label]:
+                        self.assertNotIn(forbidden, text)
+                else:
+                    self.assertIn(preprint_label, text)
+                    for forbidden in ['ICLR 2027', '3/3/2', under_review_label]:
+                        self.assertNotIn(forbidden, text)
 
 if __name__ == '__main__': unittest.main()
