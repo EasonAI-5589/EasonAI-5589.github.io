@@ -59,6 +59,7 @@ en:
     phd_short: "Seeking PhD · Fall 2027"
     supervisor: "Supervisor"
     theme_credit: 'Powered by Jekyll and the <a href="https://github.com/yaoyao-liu/minimal-light">Minimal Light</a> theme.'
+    dashboard_link: "Status"
     navigation: "Main navigation"
     language: "Language"
     color_theme: "Color theme"
@@ -279,6 +280,7 @@ zh:
     phd_short: "寻求博士机会 · 2027 年秋季"
     supervisor: "导师"
     theme_credit: '基于 Jekyll 与 <a href="https://github.com/yaoyao-liu/minimal-light">Minimal Light</a> 主题构建。'
+    dashboard_link: "状态"
     navigation: "主导航"
     language: "语言"
     color_theme: "页面主题"

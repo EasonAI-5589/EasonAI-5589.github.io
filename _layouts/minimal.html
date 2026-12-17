@@ -82,7 +82,8 @@
     </header>
     <main class="site-content" id="main">
       {{ content }}
-      <p class="theme-credit"><small>{{ copy.ui.theme_credit }}</small></p>
+      {%- assign dashboard_url = site.dashboard_url | default: '' | strip -%}
+      <p class="theme-credit"><small>{{ copy.ui.theme_credit }}{% if dashboard_url != '' %} <span class="theme-credit-sep" aria-hidden="true">·</span> <a class="dashboard-shortcut" href="{{ dashboard_url | escape }}" target="_blank" rel="noopener noreferrer nofollow">{{ copy.ui.dashboard_link | escape }}</a>{% endif %}</small></p>
     </main>
   </div>
   <dialog class="figure-dialog" aria-labelledby="figure-dialog-title">
