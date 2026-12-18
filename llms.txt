@@ -15,7 +15,7 @@ permalink: /llms.txt
   - Research Affiliate, GIFTS / Digital Economy and Financial Technology Lab (DEFT Lab), Nanyang Technological University (supervised by Prof. Lin William Cong)
   - Research Affiliate, PBC School of Finance, Tsinghua University (supervised by Prof. Xiaoyan Zhang)
   - Research Assistant, Human Machine Intelligence (HMI) Lab, School of Computer Science, Peking University (supervised by Prof. Shanghang Zhang)
-  - Remote Research Collaborator, Harvard AI and Robotics Lab, Harvard University (Prof. Mengyu Wang)
+  - Visiting Student (Remote), Harvard AI and Robotics Lab, Harvard University (Prof. Mengyu Wang)
   - Former Intern, Tencent LightSpeed Studios (Singapore team)
 - Research Focus: World models, AI agents (agent harnesses, post-training), and efficient vision-language models (visual token reduction, hallucination mitigation).
 - Identity Note: Distinct from other researchers named Yichen Guo; associated with GitHub `EasonAI-5589` and NTU email `yichen013@e.ntu.edu.sg`.
@@ -24,7 +24,7 @@ permalink: /llms.txt
 
 - **WorldEcho / WorldSync** — *Do Robotic World Models Really Follow Actions? Diagnosing and Aligning Action-Conditioned Generation for Policy Learning* (ICLR 2027 Accepted): https://arxiv.org/abs/2608.24885
 - **ReMAP** — *ReMAP: Restoring the Perceptual Cycle with Reasoning-Time Latent Visual Memory* (ICLR 2027 Accepted): https://arxiv.org/abs/2610.05097 | Project: {{ '/projects/remap/' | absolute_url }}
-- **STAR-Pro** — *STAR-Pro: Stage-Wise Token Adaptive Reduction with Progressive Refinement for Efficient Large Vision-Language Models* (Co-first author, arXiv Preprint): https://arxiv.org/abs/2609.05916 | Code: https://github.com/EasonAI-5589/starpro
+- **STAR-Pro** — *STAR-Pro: Stage-Wise Token Adaptive Reduction with Progressive Refinement for Efficient Large Vision-Language Models* (Co-first author, arXiv Preprint): https://arxiv.org/abs/2609.05916 | Code: https://github.com/EasonAI-5589/starpro | Project: {{ '/starpro/' | absolute_url }}
 - **MiCo** — *MiCo: Mutual Information Coverage Optimization through Semantic Erasure Modeling for Efficient MLLM Inference* (Co-first author, arXiv Preprint): https://arxiv.org/abs/2609.34330 | Project: {{ '/projects/mico/' | absolute_url }}
 - **RegimeVGGT** — *RegimeVGGT: Layer-Wise Spatially Preserving Redundancy Removal for Visual Geometry Grounded Transformer* (NeurIPS 2026 Accepted): https://arxiv.org/abs/2606.18439 | Project: {{ '/projects/regimevggt/' | absolute_url }}
 - **SafeDojo** — *SafeDojo: Safe Reinforcement Learning for VLA via Interactive World Model* (CoRL 2026 Accepted): https://arxiv.org/abs/2606.20698 | Project: {{ '/projects/safedojo/' | absolute_url }}
