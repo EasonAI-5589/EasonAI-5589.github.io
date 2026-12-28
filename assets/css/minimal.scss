@@ -38,8 +38,8 @@ html { scroll-padding-top:24px; }
 .profile-contact { display:flex; flex-wrap:wrap; justify-content:center; align-items:baseline; gap:4px 10px; }
 .profile-phd { margin:12px 0 0; font-size:14px; line-height:1.4; }
 .profile-phd a { color:var(--heading); }
-.social-icons { display:flex; justify-content:center; align-items:center; gap:6px; margin-top:16px; }
-.social-icons a { flex:0 0 2.4rem; margin-right:0; }
+.social-icons { display:flex; flex-wrap:wrap; justify-content:center; align-items:center; gap:3px; margin-top:16px; }
+.social-icons a { flex:0 0 1.95rem; margin-right:0; }
 .profile .social-icons a { color:var(--heading) !important; }
 .profile .social-icons a:hover { background:var(--surface); color:var(--link-hover) !important; }
 .social-icons svg { width:20px; height:20px; vertical-align:middle; fill:none; stroke:currentColor; stroke-width:1.6; stroke-linecap:round; stroke-linejoin:round; }

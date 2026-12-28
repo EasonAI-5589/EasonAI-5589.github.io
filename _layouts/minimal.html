@@ -4,6 +4,7 @@
 {%- if locale == 'zh' -%}{%- assign locale_prefix = '/zh' -%}{%- endif -%}
 {%- assign home_url = locale_prefix | append: '/' -%}
 {%- assign dashboard_url = site.dashboard_url | default: '' | strip -%}
+{%- assign radar_url = site.radar_url | default: '' | strip -%}
 {%- if page.url == '/' -%}
   {%- assign seo_title = 'Yichen (Eason) Guo · AI Research · Nanyang Technological University (NTU)' -%}
 {%- elsif page.url == '/zh/' -%}
@@ -26,6 +27,7 @@
   {% if site.google_site_verification %}<meta name="google-site-verification" content="{{ site.google_site_verification | escape }}">{% endif %}
   {% if site.bing_site_verification %}<meta name="msvalidate.01" content="{{ site.bing_site_verification | escape }}">{% endif %}
   <link rel="canonical" href="{{ page.url | absolute_url }}">
+  {% if radar_url != '' %}<link rel="alternate" type="application/rss+xml" title="AI Daily Radar · Yichen Guo" href="{{ '/radar/feed.xml' | absolute_url }}">{% endif %}
   {% if page.lang_en and page.lang_zh %}
   <link rel="alternate" hreflang="en" href="{{ page.lang_en | absolute_url }}">
   <link rel="alternate" hreflang="zh-CN" href="{{ page.lang_zh | absolute_url }}">
@@ -119,6 +121,7 @@
         <a href="mailto:{{ site.author.email }}" aria-label="{{ copy.ui.email_label }}" title="{{ copy.ui.email_label }}"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="1"/><path d="m3 6 9 7 9-7"/></svg></a>
         {% if site.show_cv %}<a class="profile-cv" href="{{ locale_prefix | append: '/cv/' | relative_url }}" aria-label="{{ copy.ui.view_cv }}" title="{{ copy.ui.view_cv }}"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14 3H5v18h14V8l-5-5Z M14 3v5h5"/><text x="12" y="16.5" text-anchor="middle" fill="currentColor" stroke="none" font-family="Arial, sans-serif" font-size="7" font-weight="700">CV</text></svg></a>{% endif %}
         {% if dashboard_url != '' %}<a class="profile-dashboard" href="{{ dashboard_url | escape }}" target="_blank" rel="noopener noreferrer nofollow" aria-label="{{ copy.ui.dashboard_link | escape }}" title="{{ copy.ui.dashboard_link | escape }}"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="9" rx="1"/><rect x="14" y="3" width="7" height="5" rx="1"/><rect x="14" y="12" width="7" height="9" rx="1"/><rect x="3" y="16" width="7" height="5" rx="1"/></svg></a>{% endif %}
+        {% if radar_url != '' %}<a class="profile-radar" href="{{ radar_url | relative_url }}" aria-label="{{ copy.ui.radar_link | escape }}" title="{{ copy.ui.radar_link | escape }}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11a9 9 0 0 1 9 9"/><path d="M4 4a16 16 0 0 1 16 16"/><circle cx="5" cy="19" r="1"/></svg></a>{% endif %}
       </div>
       <nav class="profile-nav" aria-label="{{ copy.ui.navigation }}">
         <a href="{{ home_url | relative_url }}#about">{{ copy.ui.about }}</a>

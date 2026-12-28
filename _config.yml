@@ -163,6 +163,8 @@ mapmyvisitors_id         : "b62MJgfLx49SYGCjgV1xM7DswosPfq-0XClcoi4pyf0"
 
 # Personal status dashboard icon link in the sidebar; empty = hidden
 dashboard_url            : "https://huggingface.co/spaces/YICHEN013/gifts-dashboard"
+# AI Daily Radar icon link in the sidebar; empty = hidden
+radar_url                : "/radar/"
 
 
 # Reading Files

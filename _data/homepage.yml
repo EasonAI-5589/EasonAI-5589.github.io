@@ -60,6 +60,7 @@ en:
     supervisor: "Supervisor"
     theme_credit: 'Powered by Jekyll and the <a href="https://github.com/yaoyao-liu/minimal-light">Minimal Light</a> theme.'
     dashboard_link: "Status"
+    radar_link: "AI Daily Radar"
     navigation: "Main navigation"
     language: "Language"
     color_theme: "Color theme"
@@ -281,6 +282,7 @@ zh:
     supervisor: "导师"
     theme_credit: '基于 Jekyll 与 <a href="https://github.com/yaoyao-liu/minimal-light">Minimal Light</a> 主题构建。'
     dashboard_link: "状态"
+    radar_link: "每日 AI 早报"
     navigation: "主导航"
     language: "语言"
     color_theme: "页面主题"
