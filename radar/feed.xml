@@ -5,8 +5,50 @@
     <link>https://yichen-guo.com/radar/</link>
     <description>每日 AI 圈要闻、GitHub Trending、Hugging Face 热门模型与高赞论文精选（新加坡时间每日更新）。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 28 Dec 2026 12:40:00 +0800</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 08:34:00 +0800</lastBuildDate>
     <atom:link href="https://yichen-guo.com/radar/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>2026-12-29 每日 AI 要闻与 GitHub / HF 趋势早报</title>
+      <link>https://yichen-guo.com/radar/#2026-12-29</link>
+      <guid isPermaLink="true">https://yichen-guo.com/radar/#2026-12-29</guid>
+      <pubDate>Tue, 29 Dec 2026 08:34:00 +0800</pubDate>
+      <description><![CDATA[Antigravity 再次为全体用户重置 Gemini 额度：Varun Mohan 于 12-29 05:11（SGT）发帖宣布再次为所有 Antigravity 用户重置 Gemini 额度（保留原每周刷新时间），助力年底使用 Neon 与 Helium（AIHOT 标注已启动、尚无全员完成确认）。Varun 原帖]]></description>
+      <content:encoded><![CDATA[<p style="padding:10px 14px;border-left:3px solid #ad4036;background:#fdf2f0;"><strong>🚨 突发动态：</strong><strong>Antigravity 再次为全体用户重置 Gemini 额度</strong>：Varun Mohan 于 12-29 05:11（SGT）发帖宣布再次为所有 Antigravity 用户重置 Gemini 额度（保留原每周刷新时间），助力年底使用 Neon 与 Helium（AIHOT 标注已启动、尚无全员完成确认）。<a href="https://x.com/_mohansolo/status/2137657618319728735" target="_blank" rel="noopener noreferrer">Varun 原帖</a></p>
+<p style="padding:10px 14px;border-left:3px solid #ad4036;background:#fdf2f0;"><strong>🚨 突发动态：</strong><strong>Codex 再次预告假期额外重置</strong>：OpenAI 工程师 Tibo 于 12-29 07:03（SGT）发帖宣布按剧本在太平洋时间 16:00（北京时间 12-29 08:00）前再发一轮重置（AIHOT 截至 08:22 暂标已过预计时间、到账尚未核实）。<a href="https://x.com/thsottiaux/status/2137685978311720999" target="_blank" rel="noopener noreferrer">Tibo 原帖</a></p>
+<h2>今日 AI 圈要闻</h2><ol>
+<li><strong>Sand.ai 开源 482B 参数视频生成基座模型 MAGI-2</strong>：每 token 激活约 <strong>27B</strong>，权重与推理代码同步上架 GitHub 和 Hugging Face，支持 T2V、R2V 与首帧控制 I2V 原生音视频生成，16 步采样且无需 CFG，输出 540p/720p（12.5/25 fps）同步音视频。<a href="https://x.com/SandAI_HQ/status/2137579376325886436" target="_blank" rel="noopener noreferrer">Sand.ai 原帖</a> ｜ <a href="https://aihot.news/items/lsjbf8qslmnhk6ebjnamhxylz" target="_blank" rel="noopener noreferrer">AIHOT</a></li>
+<li><strong>OpenAI Codex Cloud 支持在 iPhone 端直接构建并预览 iOS 应用</strong>：无需配置 Xcode，用户在桌面或移动端聊天描述需求即可在对话旁实时预览与迭代；OpenAI 总裁 Greg Brockman 实测称编程近 20 年来首次直接用手机建成了第一个 iOS 应用。<a href="https://x.com/gdb/status/2137635018843603293" target="_blank" rel="noopener noreferrer">Greg Brockman</a> ｜ <a href="https://aihot.news/items/l1bdh8s2oxl0mxeg6a389beu3" target="_blank" rel="noopener noreferrer">AIHOT</a></li>
+<li><strong>FT 曝 OpenAI 投资者施压降本与变现，以支撑 2027 年上半年超万亿美元潜在 IPO</strong>：报道称 OpenAI 今夏年化营收达 <strong>500 亿美元</strong> 后增速放缓、第四季度未达内部预期，且上季度单季烧掉 <strong>135 亿美元</strong> 现金，投资者要求证明面向庞大用户群的可持续盈利能力。<a href="https://www.ithome.com/1/048/825.htm" target="_blank" rel="noopener noreferrer">IT之家</a> ｜ <a href="https://aihot.news/items/j7zmonp7sv3zdrb3jxmiisst2" target="_blank" rel="noopener noreferrer">AIHOT</a></li>
+<li><strong>Anthropic 回应 Claude Desktop 隐藏设备检测模块“Umber Finch”争议：系反滥用测试、现已关闭</strong>：工程师 Addy Osmani 证实该模块针对部分账号用于识别账号农场与违规转售、未读取聊天记录，目前测试已停用（研究人员此前发现其检测硬件标识、TPM、代理、Frida 及 5 秒内键鼠事件次数）。<a href="https://aihot.news/items/kwz3hh43554ffd6dieom9wro6" target="_blank" rel="noopener noreferrer">AIHOT 整理</a></li>
+<li><strong>Waymo 获宾夕法尼亚州完全自动驾驶许可，费城数周内启动无安全员路测</strong>：Waymo 宣布正式获批在宾州开展完全自动驾驶，未来数周费城将上路无人类安全员车辆，匹兹堡计划 2027 年跟进，预计新年面向公众提供商业乘车服务。<a href="https://x.com/Waymo/status/2137665269296406834" target="_blank" rel="noopener noreferrer">Waymo 原帖</a> ｜ <a href="https://aihot.news/items/wxu8t4ar2m75yfy133gtrweom" target="_blank" rel="noopener noreferrer">AIHOT</a></li>
+<li><strong>腾讯混元发布 Hypa 物理智能体框架与 Hy4-Hypa，蚂蚁数科开源 0.8B 文档 OCR 模型 DT-OCR-1.0</strong>：混元 <strong>Hypa</strong> 复用 Coding Agent 脚手架、仅以 <code>/spec</code> 等 5 个极简接口接入物理世界并开源 RUA 框架；蚂蚁数科基于 Qwen3.5 微调推出 <strong>DT-OCR-1.0</strong>，支持印刷体识别、数学公式转 LaTeX 与复杂表格重建。<a href="https://mp.weixin.qq.com/s/f3ig9pPR6kwfLw0kiBjuwg" target="_blank" rel="noopener noreferrer">腾讯混元</a> ｜ <a href="https://huggingface.co/inclusionAI/DT-OCR-1.0" target="_blank" rel="noopener noreferrer">DT-OCR-1.0</a></li>
+<li><strong>国内多 Agent 与工程优化进展：MiniMax 公开 AI 管家 Bunny 并行架构，openJiuwen 路由登榜</strong>：MiniMax 公布 <strong>Bunny</strong> 底层架构，通过一条可持续数月的主对话最多并行统筹 <strong>20 项</strong> 独立任务；<strong>openJiuwen JiuwenRouter</strong> 拿下模型路由双榜第一，宣称同等质量下成本最高省 <strong>66.5%</strong>；另量子位报道工业级通用物理基础模型发布、仿真提速 <strong>1000 倍</strong>。<a href="https://www.qbitai.com/2026/12/519897.html" target="_blank" rel="noopener noreferrer">MiniMax Bunny</a> ｜ <a href="https://www.qbitai.com/2026/12/519915.html" target="_blank" rel="noopener noreferrer">JiuwenRouter</a> ｜ <a href="https://www.qbitai.com/2026/12/519952.html" target="_blank" rel="noopener noreferrer">物理基础模型</a></li>
+<li><strong>具身智能与可复现研究新进展：RoboEscape、EmbodiVerse、HABIT 与 AuditOwl 集中亮相</strong>：复旦/清华/美团推出 <strong>RoboEscape</strong> 自动生成带可验证解的密室评测长程具身规划；MirroS 联合 NVIDIA/MIT/UCB 推出覆盖 <strong>143 种本体、1,000 项任务</strong> 的 <strong>EmbodiVerse</strong>；NeurIPS 2026 获奖报告点名 KAIST 人机协作数据集 <strong>HABIT</strong> 与柏林自由大学论文代码证据溯源工具 <strong>AuditOwl</strong>。<a href="https://x.com/i/status/2137468848622465032" target="_blank" rel="noopener noreferrer">RoboEscape</a> ｜ <a href="https://x.com/i/status/2137423298443010229" target="_blank" rel="noopener noreferrer">EmbodiVerse</a> ｜ <a href="https://x.com/i/status/2137696599182602457" target="_blank" rel="noopener noreferrer">HABIT</a> ｜ <a href="https://x.com/i/status/2137651048990883867" target="_blank" rel="noopener noreferrer">AuditOwl</a></li>
+</ol>
+<h2>GitHub Trending</h2><ol>
+<li><a href="https://github.com/0x0funky/agent-sprite-forge" target="_blank" rel="noopener noreferrer"><code>0x0funky/agent-sprite-forge</code></a>（今日 <strong>+1,492★</strong> / 总 10,718★）— 一句话把需求转成 2D 游戏角色、动作、地图乃至可玩浏览器小游戏的 Agent Skills 套件</li>
+<li><a href="https://github.com/Thysrael/Horizon" target="_blank" rel="noopener noreferrer"><code>Thysrael/Horizon</code></a>（今日 <strong>+1,853★</strong> / 总 22,639★）— AI 驱动的个人专属新闻情报雷达，自动去噪并生成中英文每日简报</li>
+<li><a href="https://github.com/thisnick/agent-wechat" target="_blank" rel="noopener noreferrer"><code>thisnick/agent-wechat</code></a>（今日 <strong>+841★</strong> / 总 3,505★）— 面向桌面端、CLI、API 与 AI 智能体（OpenClaw）的 Rust 开源微信客户端替代方案</li>
+<li><a href="https://github.com/BitterSecurity/Decepticon" target="_blank" rel="noopener noreferrer"><code>BitterSecurity/Decepticon</code></a>（今日 <strong>+1,546★</strong> / 总 28,225★）— 面向红队安全测试的自主渗透智能体（Autonomous Hacking Agent）</li>
+<li><a href="https://github.com/NVIDIA/warp" target="_blank" rel="noopener noreferrer"><code>NVIDIA/warp</code></a>（今日 <strong>+680★</strong> / 总 8,685★）— 英伟达开源 Python 框架，用于 GPU 加速物理仿真、机器人学与机器学习计算</li>
+<li><a href="https://github.com/lusor-ai/lusor" target="_blank" rel="noopener noreferrer"><code>lusor-ai/lusor</code></a>（今日 <strong>+920★</strong> / 总 2,590★）— 将 AI 智能体带到移动端，支持在云端规模化部署并操控真实 iPhone 与 Android 设备</li>
+</ol>
+<h2>Hugging Face 热门模型</h2><ol>
+<li><a href="https://huggingface.co/zai-org/GLM-5.4" target="_blank" rel="noopener noreferrer"><code>zai-org/GLM-5.4</code></a>（1,202 赞 / 1.6 万下载，text-generation）— 智谱最新开源的 Loop Transformer 架构旗舰 MoE（754B 总参 / 32B 激活，1M 上下文）</li>
+<li><a href="https://huggingface.co/TelegramMessenger/TinyASR" target="_blank" rel="noopener noreferrer"><code>TelegramMessenger/TinyASR</code></a>（1,108 赞 / 端侧 INT4，GPL-3.0 / automatic-speech-recognition）— Telegram 开源的极轻量多语言流式语音识别模型集，覆盖 75 种语言、单模型约 30–38 MiB，支持手机/桌面/浏览器 WASM 实时推理</li>
+<li><a href="https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B" target="_blank" rel="noopener noreferrer"><code>meta-models/Muse-Glimmer-1.5-30B</code></a>（2,288 赞 / 9.1 万下载，Apache-2.0 / image-text-to-text）— Meta Superintelligence Labs 30B 开源多模态编程与 Agent 本地部署模型</li>
+<li><a href="https://huggingface.co/Qwen/Qwen4-35B-A3B" target="_blank" rel="noopener noreferrer"><code>Qwen/Qwen4-35B-A3B</code></a>（12,143 赞 / 58.3 万下载，Apache-2.0 / image-text-to-text）— 通义千问 4 代 35B 总参 / 3B 激活高效多模态 MoE（含 MTP 加速）</li>
+<li><a href="https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview" target="_blank" rel="noopener noreferrer"><code>mistralai/NemoChonk-Nano-95B-A7B-Preview</code></a>（3,071 赞 / 5.5 万下载，image-text-to-text）— Mistral 5 Nano 预览版稀疏 MoE（95.2B 总参 / 6.7B 激活），单卡可部署的多模态前沿模型</li>
+</ol>
+<h2>Hugging Face 高赞论文</h2><ol>
+<li><a href="https://huggingface.co/papers/2612.41291" target="_blank" rel="noopener noreferrer"><code>3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements</code></a>（arXiv:2612.41291，▲240）— 评测编程智能体在多轮需求增改与撤回下持续开发可玩 3D 游戏的回归稳健性</li>
+<li><a href="https://huggingface.co/papers/2612.41450" target="_blank" rel="noopener noreferrer"><code>RSIBench: Can AI Agents Improve Their Own Harnesses?</code></a>（arXiv:2612.41450，▲192）— 聚焦递归自改进（RSI），系统评测 AI 智能体能否自主优化自身上下文、工具与反馈 Harness</li>
+<li><a href="https://huggingface.co/papers/2612.41456" target="_blank" rel="noopener noreferrer"><code>One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction</code></a>（arXiv:2612.41456，▲84）— 用单一原生多模态大模型统一流式视频空间推理与深度及相机位姿三维重建</li>
+<li><a href="https://huggingface.co/papers/2612.34357" target="_blank" rel="noopener noreferrer"><code>Angle-Scheduled Muon: Replacing Implicit Step Decay with an Explicit Schedule</code></a>（arXiv:2612.34357，▲53）— 针对 Muon 优化器训练中权重范数增长导致的隐式步长衰减，提出显式角度调度策略</li>
+<li><a href="https://huggingface.co/papers/2612.41443" target="_blank" rel="noopener noreferrer"><code>PixRenderer: VAE-Free Streaming Generative Reference Rendering</code></a>（arXiv:2612.41443，▲36）— 面向游戏引擎与仿真器的无 VAE 流式生成式参考渲染器，兼顾低延迟交互与可控真实感输出</li>
+</ol>
+<p style="color:#626b78;font-size:13px;">在网页版查看历史归档：<a href="https://yichen-guo.com/radar/#2026-12-29">https://yichen-guo.com/radar/#2026-12-29</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>2026-12-28 每日 AI 要闻与 GitHub / HF 趋势早报</title>
       <link>https://yichen-guo.com/radar/#2026-12-28</link>
