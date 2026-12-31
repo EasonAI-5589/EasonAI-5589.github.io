@@ -5,8 +5,48 @@
     <link>https://yichen-guo.com/radar/</link>
     <description>每日 AI 圈要闻、GitHub Trending、Hugging Face 热门模型与高赞论文精选（新加坡时间每日更新）。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 29 Dec 2026 08:34:00 +0800</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 10:18:00 +0800</lastBuildDate>
     <atom:link href="https://yichen-guo.com/radar/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>2026-12-31 每日 AI 要闻与 GitHub / HF 趋势早报</title>
+      <link>https://yichen-guo.com/radar/#2026-12-31</link>
+      <guid isPermaLink="true">https://yichen-guo.com/radar/#2026-12-31</guid>
+      <pubDate>Thu, 31 Dec 2026 10:18:00 +0800</pubDate>
+      <description><![CDATA[阿里 Qwen 发布图像生成与编辑模型 Qwen-Image-3.5；阿里同步发布新一代语音模型 Qwen-Audio-4 系列；面壁智能发布并开源全双工全模态智能体模型 MiniCPM-o 5.5]]></description>
+      <content:encoded><![CDATA[<h2>今日 AI 圈要闻</h2><ol>
+<li><strong>阿里 Qwen 发布图像生成与编辑模型 Qwen-Image-3.5</strong>：支持文生图、图生图与超百轮像素级一致的多轮编辑（演示最高 500 次换装）、单次最多 10 张参考图、原生 RGBA 透明图与数十种语言文字渲染；以 <strong>1481 分</strong>进入 Image Edit Arena 助力阿里升至总榜第 2 实验室，在 Artificial Analysis 图像编辑榜升至第 5（输出 <strong>$12/1k 图</strong>，较上代 $40 大幅降价）。<a href="https://qwen.ai/blog?id=qwen-image-3.5" target="_blank" rel="noopener noreferrer">Qwen 博客</a> ｜ <a href="https://x.com/Alibaba_Qwen/status/2138191457811054765" target="_blank" rel="noopener noreferrer">Qwen 原帖</a> ｜ <a href="https://aihot.news/items/z8lm7o7bg4mrtkf71o04uf91n" target="_blank" rel="noopener noreferrer">AIHOT</a></li>
+<li><strong>阿里同步发布新一代语音模型 Qwen-Audio-4 系列</strong>：涵盖实时交互（Live）、语音合成（TTS）与语音识别（ASR）三款专项模型；其中 <strong>Qwen-Audio-4-TTS</strong> 登顶 Artificial Analysis 语音合成与声音复刻全球第一，<strong>Qwen-Audio-4-Live</strong> 在 FDB 全双工评测 6 项指标中夺得 5 项第一，ASR 可识别语言扩展至 <strong>153 种</strong>并支持实时多说话人分离。<a href="https://www.qbitai.com/2026/12/520085.html" target="_blank" rel="noopener noreferrer">量子位</a></li>
+<li><strong>面壁智能发布并开源全双工全模态智能体模型 MiniCPM-o 5.5</strong>：采用 <strong>35B-A3B</strong> MoE 架构（Apache-2.0），将实时视听流、语音表达、深度思考与工具调用统一在同一时间线上，实现“边看边听边说边思考执行”，官方称刷新开源全双工全模态 SOTA。<a href="https://huggingface.co/openbmb/MiniCPM-o-5_5" target="_blank" rel="noopener noreferrer">Hugging Face</a> ｜ <a href="https://aihot.news/items/tvbzozjbetq1x5qccrsou9myx" target="_blank" rel="noopener noreferrer">AIHOT</a></li>
+<li><strong>蚂蚁 inclusionAI 开源千亿参数视觉语言模型 LLaDA3.0-Air-Preview</strong>：参数规模超 <strong>1000 亿</strong>，采用 Self-Spec 自投机解码（块扩散并行起草 token + 单次自回归验证，无需独立草稿模型），官方模型卡已公布 19 项基准成绩与解码加速数据。<a href="https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview" target="_blank" rel="noopener noreferrer">Hugging Face</a> ｜ <a href="https://aihot.news/items/mzti8kcgslisw4ahi68natth8" target="_blank" rel="noopener noreferrer">AIHOT</a></li>
+<li><strong>纽约时报曝 SpaceX 曾用 Claude 回复训练 Grok，遭封禁后关停数百人项目</strong>：报道援引十余名现职与前员工及内部备忘录称，SpaceX 团队一年多来对比 Grok 与 Anthropic 模型并多次直接将 Claude 回复用作 Grok 训练数据；被封后员工改用个人号与第三方渠道，Anthropic 高管投诉后 SpaceX 切断访问并关停该项目，但双方仍维持算力合作。<a href="https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/" target="_blank" rel="noopener noreferrer">The Decoder</a> ｜ <a href="https://aihot.news/items/dg6k2mbxim94urdp4dbep230k" target="_blank" rel="noopener noreferrer">AIHOT</a></li>
+<li><strong>小米发布通用机器人基座模型 Xiaomi-Robotics-2，高德推出具身仿真平台 ABot-Sim 0</strong>：<strong>Xiaomi-Robotics-2</strong> 凭同一套权重在未见环境零样本完成 <strong>200+</strong> 开放任务，在 RoboCasa365 以 <strong>69.2%</strong> 成功率居 Non-agentic 组第一，并在汽车工厂两机连续 20 小时折叠 3,294 个料箱；高德 <strong>ABot-Sim 0</strong> 靠纯仿真数据训练实现真机货架补货与拣货成功率双双超 <strong>90%</strong>，并开源超 3,500 个可交互 3D 资产数据集。<a href="https://www.qbitai.com/2026/12/520099.html" target="_blank" rel="noopener noreferrer">Xiaomi-Robotics-2</a> ｜ <a href="https://www.qbitai.com/2026/12/520106.html" target="_blank" rel="noopener noreferrer">ABot-Sim 0</a></li>
+<li><strong>Redwood Research 量化分析训练期 IP 泄露对前沿模型追赶周期的影响</strong>：文章在假设模型权重安全的前提下评估代码、数据管线与算法洞察泄露后果，估算美国前沿训练约需 <strong>3e26 FLOPs</strong>、中国开发者合计算力约相当于最富算力美企的 <strong>40%</strong>；在高严重度泄露下追赶仅需数月且几无稳态滞后，仅口头泄露则多延约 3 个月。<a href="https://aihot.news/items/zlwrepw8293fqyoxp0jnn5ywr" target="_blank" rel="noopener noreferrer">AIHOT 整理</a></li>
+<li><strong>具身控制与通用视觉研究新进展：Motion Mamba 2.0、Omni-Reason-1 与 TeamFlowRL 亮相</strong>：北大/NTU 等提出 <strong>Motion Mamba 2.0</strong> 结合自回归扩散与有界 Mamba 状态，在 RTX 4090 将人形长程动作窗口延迟从 1,685.35ms 压至 <strong>276.14ms</strong>（提速 <strong>6.14×</strong>）；CMU/UCB 团队推出通用视频模型 <strong>Omni-Reason-1</strong> 在统一视频接口上完成 <strong>101 项</strong>视觉任务（最强基线 19 项）；中山大学提出多智能体流策略在线强化学习 <strong>TeamFlowRL</strong>，在 51 组仿真配置平均增益 <strong>47.3%</strong>。<a href="https://x.com/i/status/2138425401886273699" target="_blank" rel="noopener noreferrer">Motion Mamba 2.0</a> ｜ <a href="https://x.com/i/status/2138243201743949940" target="_blank" rel="noopener noreferrer">Omni-Reason-1</a> ｜ <a href="https://x.com/i/status/2138334305315147850" target="_blank" rel="noopener noreferrer">TeamFlowRL</a></li>
+</ol>
+<h2>GitHub Trending</h2><ol>
+<li><a href="https://github.com/cursor/plugins" target="_blank" rel="noopener noreferrer"><code>cursor/plugins</code></a>（今日 <strong>+2,574★</strong> / 总 32,812★）— Cursor 官方插件规范与官方插件集合（TypeScript）</li>
+<li><a href="https://github.com/0x0funky/agent-sprite-forge" target="_blank" rel="noopener noreferrer"><code>0x0funky/agent-sprite-forge</code></a>（今日 <strong>+2,326★</strong> / 总 14,865★）— 一句话把需求转成 2D 游戏角色、动作、地图乃至可玩浏览器小游戏的 Agent Skills 套件</li>
+<li><a href="https://github.com/mattpocock/skills" target="_blank" rel="noopener noreferrer"><code>mattpocock/skills</code></a>（今日 <strong>+1,689★</strong> / 总 362,490★）— Matt Pocock 面向真实工程实践整理并开源的 <code>.agents</code> 个人技能合集</li>
+<li><a href="https://github.com/OpenBMB/VoxCPM" target="_blank" rel="noopener noreferrer"><code>OpenBMB/VoxCPM</code></a>（今日 <strong>+495★</strong> / 总 46,769★）— OpenBMB 开源无分词器多语言语音合成模型 VoxCPM2，支持声音设计与高保真克隆</li>
+<li><a href="https://github.com/pbakaus/impeccable" target="_blank" rel="noopener noreferrer"><code>pbakaus/impeccable</code></a>（今日 <strong>+1,065★</strong> / 总 134,072★）— 面向编程智能体的前端设计词汇与审计套件，在交付前拦截模板化“AI 味”界面</li>
+<li><a href="https://github.com/BitterSecurity/Decepticon" target="_blank" rel="noopener noreferrer"><code>BitterSecurity/Decepticon</code></a>（今日 <strong>+2,052★</strong> / 总 32,191★）— 面向红队安全测试的自主渗透智能体（Autonomous Hacking Agent）</li>
+</ol>
+<h2>Hugging Face 热门模型</h2><ol>
+<li><a href="https://huggingface.co/TelegramMessenger/TinyASR" target="_blank" rel="noopener noreferrer"><code>TelegramMessenger/TinyASR</code></a>（3,132 赞 / 端侧 INT4，Apache-2.0 / automatic-speech-recognition）— Telegram 开源的极轻量多语言流式 Zipformer 语音识别模型集，覆盖 75 种语言、单模型约 30–38 MiB，支持手机/桌面/浏览器 WASM 实时推理</li>
+<li><a href="https://huggingface.co/FermionResearch/Neutrino-2" target="_blank" rel="noopener noreferrer"><code>FermionResearch/Neutrino-2</code></a>（1,179 赞 / 1.9 万下载，text-generation）— Fermion Research 基于 Inkling-2-Mini 将 26.4B 循环推理模型压缩 10.87× 至 <strong>4.80 GB</strong>，保留 98.8% 精度且可在 16 GB MacBook Air 跑出超 <strong>100 tok/s</strong></li>
+<li><a href="https://huggingface.co/openbmb/MiniCPM-o-5_5" target="_blank" rel="noopener noreferrer"><code>openbmb/MiniCPM-o-5_5</code></a>（754 赞 / 35.9B 总参，Apache-2.0 / any-to-any）— 面壁智能开源的首个原生全双工全模态智能体模型，35B-A3B MoE 架构统一视听流、思考与工具调用</li>
+<li><a href="https://huggingface.co/Qwen/Qwen4-35B-A3B" target="_blank" rel="noopener noreferrer"><code>Qwen/Qwen4-35B-A3B</code></a>（12,504 赞 / 62.0 万下载，Apache-2.0 / image-text-to-text）— 通义千问 4 代 35B-A3B 高效多模态 MoE 模型（含 MTP 加速）</li>
+<li><a href="https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B" target="_blank" rel="noopener noreferrer"><code>meta-models/Muse-Glimmer-1.5-30B</code></a>（2,545 赞 / 10.7 万下载，Apache-2.0 / image-text-to-text）— Meta Superintelligence Labs 开源的 30B 多模态编程与智能体本地部署模型</li>
+</ol>
+<h2>Hugging Face 高赞论文</h2><ol>
+<li><a href="https://huggingface.co/papers/2612.45408" target="_blank" rel="noopener noreferrer"><code>GWM-Elysium-v1: Towards Agent-Driven World Models for Real-Time Omni Streaming Interaction</code></a>（arXiv:2612.45408，▲191）— 面向实时全模态流式交互的智能体驱动世界模型，打通在线规划推理与连续视听渲染</li>
+<li><a href="https://huggingface.co/papers/2612.45409" target="_blank" rel="noopener noreferrer"><code>YiMu: Direct Your Avatar in Real Time with Versatile Control</code></a>（arXiv:2612.45409，▲94）— 面向数字人助手与交互视频编辑的实时可控交互式视频生成模型家族，支持多模态连续指令控制与时序一致渲染</li>
+<li><a href="https://huggingface.co/papers/2612.44245" target="_blank" rel="noopener noreferrer"><code>When Agents Can Rewrite Model Weights</code></a>（arXiv:2612.44245，▲87）— 系统评测无梯度编程智能体直接改写模型权重的能力边界：直接提升推理仍困难，但在格式控制、修复训练缺陷与重构架构上表现突出</li>
+<li><a href="https://huggingface.co/papers/2612.43788" target="_blank" rel="noopener noreferrer"><code>Ruler-SI: Noise-Calibrated Adaptive Validation for Agent Self-Improvement</code></a>（arXiv:2612.43788，▲45）— 针对智能体自改进中的评测噪声问题，提出噪声校准自适应验证方法以区分真实提升与随机波动</li>
+<li><a href="https://huggingface.co/papers/2612.43893" target="_blank" rel="noopener noreferrer"><code>HyperCLOVA X OMNI: Orchestrating Helpful and Reliable Agents for Real-World Services</code></a>（arXiv:2612.43893，▲35）— NAVER Cloud 推出的面向真实在线服务的多模态智能体模型，支持图文音视频输入与工具调用，在 692 项韩国真实站点网页任务中视觉模式完成率达 <strong>88.3%</strong></li>
+</ol>
+<p style="color:#626b78;font-size:13px;">在网页版查看历史归档：<a href="https://yichen-guo.com/radar/#2026-12-31">https://yichen-guo.com/radar/#2026-12-31</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>2026-12-29 每日 AI 要闻与 GitHub / HF 趋势早报</title>
       <link>https://yichen-guo.com/radar/#2026-12-29</link>
